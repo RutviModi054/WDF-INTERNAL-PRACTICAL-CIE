@@ -1,0 +1,242 @@
+/* =========================
+   REGISTRATION PAGE
+========================= */
+
+.register-body 
+{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f7fb;
+}
+
+.register-container 
+{
+    width: 500px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.register-container h1 
+{
+    text-align: center;
+    color: #24569f;
+    font-size: 40px;
+    margin: 0;
+}
+
+.register-title 
+{
+    text-align: center;
+    color: #555;
+    font-size: 22px;
+    margin: 8px 0 30px;
+}
+
+
+/* =========================
+   REGISTRATION INPUT
+========================= */
+
+.register-container input,
+.register-container textarea 
+{
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid #aaa;
+    outline: none;
+    padding: 12px 5px;
+    margin-bottom: 22px;
+    font-size: 16px;
+    background-color: transparent;
+}
+
+.register-container input:focus,
+.register-container textarea:focus 
+{
+    border-bottom: 2px solid #24569f;
+}
+
+/* =========================
+   REGISTER BUTTON
+========================= */
+
+.register-button 
+{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #2864df;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-button:hover 
+{
+    background-color: #1d55c4;
+}
+
+.register-select 
+{
+    width: 100%;
+    padding: 12px 5px;
+    margin-bottom: 22px;
+
+    border: none;
+    border-bottom: 1px solid #aaa;
+
+    outline: none;
+
+    font-size: 16px;
+
+    background-color: transparent;
+
+    color: #666;
+}
+
+.register-select:valid 
+{
+    color: #666;
+}
+
+.register-select option 
+{
+    color: #666;
+}
+
+.register-input::placeholder 
+{
+    color: #666;
+}
+
+/* =========================
+ SEMESTER & BRANCH
+========================= */
+
+.register-select 
+{
+    color: #666;
+}
+
+.register-select:valid 
+{
+    color: #333;
+}
+
+.register-select option 
+{
+    color: #333;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+.home-body 
+{
+    margin: 0;
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-button 
+{
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: #24569f;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.back-button:hover 
+{
+    background-color: #1d4785;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer 
+{
+    text-align: center;
+    padding: 15px;
+    background-color: #24569f;
+    color: white;
+    font-size: 13px;
+    border-top: 1px solid #1d4785;
+}
+
+
+/* =========================
+   HELP DESK
+========================= */
+
+.helpdesk-content 
+{
+    flex: 1;
+    padding: 45px;
+}
+
+.helpdesk-content h1 
+{
+    margin: 0 0 30px;
+    color: #24569f;
+    font-size: 40px;
+}
+
+
+/* =========================
+   HELP DESK CARD
+========================= */
+
+.helpdesk-card 
+{
+    width: 850px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.helpdesk-card h2 
+{
+    margin: 0 0 15px;
+    color: #24569f;
+    font-size: 22px;
+}
+
+.helpdesk-card p 
+{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* =========================
+  CONTACT INFORMATION
+========================= */
+
+.contact-info p 
+{
+    margin: 8px 0;
+}
+
